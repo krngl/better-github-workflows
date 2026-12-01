@@ -1336,7 +1336,7 @@ __metadata:
     "@testing-library/jest-dom": "npm:8.0.0"
     "@testing-library/react": "npm:16.3.3"
     "@testing-library/user-event": "npm:14.6.13"
-    "@types/chrome": "npm:0.3.8"
+    "@types/chrome": "npm:0.3.9"
     "@types/node": "npm:26.6.11"
     "@types/react": "npm:19.3.3"
     "@types/react-dom": "npm:19.3.0"
@@ -3911,12 +3911,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/chrome@npm:0.3.8":
-  version: 0.3.8
-  resolution: "@types/chrome@npm:0.3.8"
+"@types/chrome@npm:0.3.9":
+  version: 0.3.9
+  resolution: "@types/chrome@npm:0.3.9"
   dependencies:
     "@types/har-format": "npm:*"
-  checksum: 10c0/6d8d025dbe43ce40f1b13d5720fb5dd9f83e6998399a62c588450c02df7c9a1a0a87d051b2f211cae10cf4a5cab6483df0f5c7b6e5d39c6ef065ab7e771e8f4f
+  checksum: 10c0/d1b779dee95f2bf36ccf0980aefa77c4855fdb6a9049faaca8811f61327fef2ff8d4f8ad57b92236b891896ab684cd681f7ffcb6545f3ac3d50825a22292eeca
   languageName: node
   linkType: hard
 
