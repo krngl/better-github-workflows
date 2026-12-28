@@ -4,10 +4,10 @@ on:
     - cron: '0 07 * * *'
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, 'renovate/**']
 
 concurrency:
-  group: ${{ github.workflow }}
+  group: ${{ github.workflow }}-${{ github.ref }}
 
 permissions:
   contents: read
